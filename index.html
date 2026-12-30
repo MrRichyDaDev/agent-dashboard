@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Agent Dashboard</title>
+<style>
+  * { margin:0; padding:0; box-sizing:border-box; }
+  body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; background:#141311; color:#f4f0e6; padding:24px; }
+  h1 { color:#d7a441; font-size:28px; margin-bottom:8px; }
+  .sub { color:#8a8578; margin-bottom:24px; font-size:14px; }
+  .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(320px,1fr)); gap:16px; }
+  .card { background:#1c1a17; border:1px solid #2e2b26; border-radius:12px; padding:20px; }
+  .card h2 { font-size:20px; margin-bottom:4px; }
+  .role { color:#d7a441; font-size:13px; margin-bottom:12px; }
+  .status { display:inline-block; padding:4px 10px; border-radius:20px; font-size:12px; font-weight:600; margin-bottom:12px; }
+  .running { background:#1e3a2f; color:#4ade80; }
+  .idle { background:#2a2a2a; color:#9ca3af; }
+  .desc { font-size:14px; color:#b8b3a6; line-height:1.5; }
+  .meta { margin-top:14px; font-size:12px; color:#6b665c; }
+  .dot { display:inline-block; width:8px; height:8px; border-radius:50%; background:#4ade80; margin-right:6px; animation:pulse 2s infinite; }
+  @keyframes pulse { 0%,100%{opacity:1} 50%{opacity:.3} }
+</style>
+</head>
+<body>
+<h1>Agent Dashboard</h1>
+<p class="sub">Live view of your Grok Bots hunting commissions</p>
+<div class="grid">
+  <div class="card">
+    <h2>Richy</h2>
+    <div class="role">Commission Hunter</div>
+    <span class="status running"><span class="dot"></span>Running</span>
+    <p class="desc">Hunting 200+ X/Twitter accounts posting Roblox dev, AI web app, UI/UX, and website freelance gigs. Compiles reachable handles with needs, post dates, and PayPal/half-upfront mentions. DMs paused until portfolio is live.</p>
+    <div class="meta">Last activity: just now</div>
+  </div>
+  <div class="card">
+    <h2>Scout</h2>
+    <div class="role">Research Teammate</div>
+    <span class="status running"><span class="dot"></span>Running</span>
+    <p class="desc">Same hunt from different corners of X to minimize overlap with Richy. Research only — never sends DMs. Cross-checking against Richy's list.</p>
+    <div class="meta">Last activity: just now</div>
+  </div>
+</div>
+</body>
+</html>
