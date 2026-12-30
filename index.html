@@ -3,76 +3,42 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Agent Dashboard — MrRichyDaDev</title>
+<title>Agent Dashboard</title>
 <style>
   * { margin:0; padding:0; box-sizing:border-box; }
-  body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; background:#141311; color:#f4f0e6; min-height:100vh; }
-  header { background:#1c1a17; border-bottom:2px solid #d7a441; padding:20px 32px; display:flex; justify-content:space-between; align-items:center; }
-  header h1 { color:#d7a441; font-size:24px; letter-spacing:1px; }
-  header .tag { color:#8a8578; font-size:13px; }
-  main { max-width:1100px; margin:0 auto; padding:32px 24px; }
-  .stats { display:grid; grid-template-columns:repeat(auto-fit,minmax(180px,1fr)); gap:16px; margin-bottom:32px; }
-  .stat { background:#1c1a17; border:1px solid #2e2b26; border-radius:10px; padding:18px; text-align:center; }
-  .stat .num { font-size:32px; color:#d7a441; font-weight:700; }
-  .stat .label { font-size:12px; color:#8a8578; text-transform:uppercase; letter-spacing:1px; margin-top:4px; }
-  .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(340px,1fr)); gap:20px; }
-  .card { background:#1c1a17; border:1px solid #2e2b26; border-radius:12px; padding:24px; transition:border-color .2s; }
-  .card:hover { border-color:#d7a441; }
-  .card h2 { font-size:20px; margin-bottom:2px; }
-  .card .role { color:#d7a441; font-size:13px; margin-bottom:14px; }
-  .status { display:inline-flex; align-items:center; gap:6px; padding:4px 12px; border-radius:20px; font-size:12px; font-weight:600; margin-bottom:14px; }
+  body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; background:#141311; color:#f4f0e6; padding:24px; }
+  h1 { color:#d7a441; font-size:28px; margin-bottom:8px; }
+  .sub { color:#8a8578; margin-bottom:24px; font-size:14px; }
+  .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(320px,1fr)); gap:16px; }
+  .card { background:#1c1a17; border:1px solid #2e2b26; border-radius:12px; padding:20px; }
+  .card h2 { font-size:20px; margin-bottom:4px; }
+  .role { color:#d7a441; font-size:13px; margin-bottom:12px; }
+  .status { display:inline-block; padding:4px 10px; border-radius:20px; font-size:12px; font-weight:600; margin-bottom:12px; }
   .running { background:#1e3a2f; color:#4ade80; }
-  .paused { background:#3a2e1e; color:#fbbf24; }
-  .desc { font-size:14px; color:#b8b3a6; line-height:1.6; }
-  .tasks { margin-top:16px; }
-  .tasks li { font-size:13px; color:#8a8578; padding:6px 0; border-bottom:1px solid #2e2b26; list-style:none; }
-  .tasks li:last-child { border-bottom:none; }
-  .meta { margin-top:16px; font-size:11px; color:#6b665c; }
-  .dot { width:8px; height:8px; border-radius:50%; background:#4ade80; display:inline-block; animation:pulse 2s infinite; }
-  .dot.paused { background:#fbbf24; animation:none; }
+  .desc { font-size:14px; color:#b8b3a6; line-height:1.5; }
+  .meta { margin-top:14px; font-size:12px; color:#6b665c; }
+  .dot { display:inline-block; width:8px; height:8px; border-radius:50%; background:#4ade80; margin-right:6px; animation:pulse 2s infinite; }
   @keyframes pulse { 0%,100%{opacity:1} 50%{opacity:.3} }
-  footer { text-align:center; padding:24px; color:#6b665c; font-size:12px; }
 </style>
 </head>
 <body>
-<header>
-  <h1>AGENT DASHBOARD</h1>
-  <span class="tag">MrRichyDaDev · Grok Bots</span>
-</header>
-<main>
-  <div class="stats">
-    <div class="stat"><div class="num">2</div><div class="label">Active Agents</div></div>
-    <div class="stat"><div class="num">400</div><div class="label">Targets Queued</div></div>
-    <div class="stat"><div class="num">0</div><div class="label">DMs Sent</div></div>
-    <div class="stat"><div class="num">10</div><div class="label">Verified Leads</div></div>
+<h1>Agent Dashboard</h1>
+<p class="sub">Live view of your Grok Bots hunting commissions</p>
+<div class="grid">
+  <div class="card">
+    <h2>Richy</h2>
+    <div class="role">Commission Hunter</div>
+    <span class="status running"><span class="dot"></span>Running</span>
+    <p class="desc">Hunting 200+ X/Twitter accounts posting Roblox dev, AI web app, UI/UX, and website freelance gigs. Compiles reachable handles with needs, post dates, and PayPal/half-upfront mentions. DMs paused until portfolio is live.</p>
+    <div class="meta">Last activity: just now</div>
   </div>
-  <div class="grid">
-    <div class="card">
-      <h2>Richy</h2>
-      <div class="role">Commission Hunter · Primary</div>
-      <span class="status running"><span class="dot"></span>Running</span>
-      <p class="desc">Hunting 200+ X accounts posting Roblox dev, AI web app, UI/UX, and website freelance gigs. Filters for Discord contact, PayPal, and half-upfront terms. DMs held until portfolio goes live.</p>
-      <ul class="tasks">
-        <li>Cross-referencing handles against Scout's list</li>
-        <li>Flagging PayPal-friendly posts</li>
-        <li>Compiling pitch templates per niche</li>
-      </ul>
-      <div class="meta">Last sync: live</div>
-    </div>
-    <div class="card">
-      <h2>Scout</h2>
-      <div class="role">Research Teammate · Secondary</div>
-      <span class="status running"><span class="dot"></span>Running</span>
-      <p class="desc">Same hunt from different X corners to minimize overlap. Research only — never sends DMs. Building the master target database.</p>
-      <ul class="tasks">
-        <li>Deduplicating against Richy's results</li>
-        <li>Scoring leads by budget signals</li>
-        <li>Tagging niche: Roblox, AI, web, design</li>
-      </ul>
-      <div class="meta">Last sync: live</div>
-    </div>
+  <div class="card">
+    <h2>Scout</h2>
+    <div class="role">Research Teammate</div>
+    <span class="status running"><span class="dot"></span>Running</span>
+    <p class="desc">Same hunt from different corners of X to minimize overlap with Richy. Research only — never sends DMs. Cross-checking against Richy's list.</p>
+    <div class="meta">Last activity: just now</div>
   </div>
-</main>
-<footer>Built by MrRichyDaDev · Powered by Grok Bots · Updated live</footer>
+</div>
 </body>
 </html>
